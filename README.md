@@ -14,7 +14,7 @@ The browser uses only the project's public anon/publishable key. Never put a Sup
 
 The `Deploy GitHub Pages` workflow publishes the Vite build from `main` at `https://goldenbrics1-boop.github.io/maptravel/`. Add the root Supabase project URL as the repository Actions variable `VITE_SUPABASE_URL` and its public anon/publishable key as `VITE_SUPABASE_ANON_KEY` under **Settings → Secrets and variables → Actions → Variables**. The publishable key is intended for browser use; never add a personal access token or `service_role` key. Without these variables, the public site still builds, but sign-in and cloud sync remain unavailable. Add the deployed URL to Supabase Auth's allowed site and redirect URLs.
 
-The source repository is private. GitHub Pages availability for private repositories depends on the account plan; the deployed Pages site itself is public.
+The GitHub repository and Pages site are public. The deploy workflow does not read `.env`; until its public Supabase project URL and publishable key are added as repository Actions variables, account sign-in and cloud sync are intentionally unavailable on the Pages site.
 
 ## User data
 
