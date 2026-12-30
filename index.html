@@ -242,9 +242,11 @@
     @media (max-width: 760px) {
       .shell { padding: 0 16px 25px; }
       .topbar { height: 64px; }
-      .top-links { gap: 12px; font-size: 11px; }
+      .top-links { gap: 8px; font-size: 10px; }
       .top-links a:nth-child(2) { display: none; }
-      .issue-tag { padding: 7px 9px; font-size: 9px; }
+      .top-links a[href="#about"], .issue-tag { display: none; }
+      .top-links .account-actions button { min-height: 34px; padding: 0 8px; font-size: 9px; white-space: nowrap; }
+      .brand { gap: 8px; font-size: 13px; }
       .intro { align-items: flex-start; flex-direction: column; gap: 18px; padding: 27px 0 20px; }
       .eyebrow { margin-bottom: 10px; font-size: 10px; }
       h1 { font-size: clamp(34px, 9vw, 46px); }
@@ -310,7 +312,7 @@
         <a href="#about">About this guide</a>
         <span class="issue-tag">NOVEMBER 2026</span>
         <span class="account-actions">
-          <button type="button" id="auth-open">Sign in / create account</button>
+          <button type="button" id="auth-open">Sign in / sign up</button>
           <button type="button" id="auth-sign-out" hidden>Sign out</button>
         </span>
       </nav>
